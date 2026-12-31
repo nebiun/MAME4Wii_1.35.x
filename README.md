@@ -1,5 +1,7 @@
-# MAME4Wii
+# MAME4Wii_1.35.x
 Another port of MAME on Wii.
+
+**THIS VERSION HAS BEEN SUPERSEDED BY THE NEW (<https://github.com/nebiun/MAME4Wii>) RELEASE.**
 
 ## OVERVIEW
 This port of MAME on Wii is based on version 0.135 of official MAME sources (<https://www.mamedev.org/>) 
